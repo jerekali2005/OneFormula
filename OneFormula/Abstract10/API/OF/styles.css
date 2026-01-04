@@ -1,0 +1,161 @@
+@font-face {
+    font-family: "F1";
+    src: url("Formula1-Regular.otf");
+}
+
+/* Estilos generales */
+body {
+    font-family: F1;
+    background-color: #000000; /* Fondo negro */
+    margin: 0;
+    padding: 0;
+    color: #FFFFFF; /* Texto blanco */
+}
+
+.container {
+    font-family: F1;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1a1a1a; /* Fondo gris oscuro */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5); /* Sombra roja */
+}
+
+h1 {
+    text-align: center;
+    color: #FF0000; /* Título rojo */
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #FFFFFF; /* Texto blanco */
+}
+
+select {
+    font-family: F1;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #FF0000; /* Borde rojo */
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #1a1a1a; /* Fondo gris oscuro */
+    color: #FFFFFF; /* Texto blanco */
+}
+
+/* Estilos para las pestañas */
+.tab {
+    font-family: F1;
+    overflow: hidden;
+    border: 1px solid #FF0000; /* Borde rojo */
+    background-color: #1a1a1a; /* Fondo gris oscuro */
+}
+
+.tab button {
+    font-family: F1;
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    font-size: 16px;
+    color: #FFFFFF; /* Texto blanco */
+    transition: 0.3s;
+}
+
+.tab button:hover {
+    font-family: F1;
+
+    background-color: #ff0000; /* Rojo al pasar por encima */
+}
+
+.tab button.active {
+    font-family: F1;
+
+    background-color: #ff3333; /* Rojo más claro para pestañas activas */
+}
+
+.tabcontent {
+    font-family: F1;
+
+    display: none;
+    padding: 20px;
+    border: 1px solid #FF0000; /* Borde rojo */
+    border-top: none;
+    background-color: #1a1a1a; /* Fondo gris oscuro */
+    color: #FFFFFF; /* Texto blanco */
+}
+
+/* Estilos para la tabla de resultados */
+.race-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+    background-color: #1a1a1a; /* Fondo gris oscuro */
+}
+
+.race-table th, .race-table td {
+    padding: 12px 15px;
+    border: 1px solid #FF0000; /* Borde rojo */
+    color: #FFFFFF; /* Texto blanco */
+}
+
+.race-table thead th {
+    background-color: #FF0000; /* Fondo rojo para los encabezados */
+}
+
+.race-table tbody tr:nth-of-type(even) {
+    background-color: #333333; /* Fila gris oscuro */
+}
+
+.race-table tbody tr {
+    border-bottom: 1px solid #FF0000; /* Borde rojo */
+}
+
+/* Colores del podio */
+.gold {
+    background-color: #FFD700; /* Dorado */
+}
+
+.silver {
+    background-color: #C0C0C0; /* Plata */
+}
+
+.bronze {
+    background-color: #CD7F32; /* Bronce */
+}
+
+/* Estilos para Q1, Q2 y Q3 */
+.q1 {
+    background-color: #009900; /* Verde claro para Q1 */
+}
+
+.q2 {
+    background-color: #33CC33; /* Verde más oscuro para Q2 */
+}
+
+.q3 {
+    background-color: #66FF66; /* Verde oscuro para Q3 */
+}
+
+/* Estilo del gráfico de posiciones */
+canvas {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    background-color: #1a1a1a; /* Fondo gris oscuro */
+}
+
+/* Adaptación para dispositivos móviles */
+@media (max-width: 768px) {
+    .race-table th, .race-table td {
+        font-size: 14px;
+    }
+}

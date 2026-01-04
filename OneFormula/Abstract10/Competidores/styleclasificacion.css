@@ -1,0 +1,233 @@
+@import url("https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap");
+
+body,
+html {
+  font-family: "Titillium Web", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #f8f9fa;
+}
+
+/* VARIABLES */
+
+:root {
+  --mercedes-color: #00d2be;
+  --redbull-color: #0600ef;
+  --ferrari-color: #dc0000;
+  --hover-color: #38383f;
+  --mclaren-color: #ff8700;
+  --aston-point-color: #0e6624;
+  --Alpha-color: #116efa;
+  --haas-color: #ff5b5b;
+  --williams-color: #8ebbff;
+  --alpine-color: #ffb2ff;
+  --kick-color: #63f850;
+
+  /* Nuevas variables de color para los equipos de los corredores 9 al 21 */
+  --alphatauri-color: #096905; /* Equipo Alpha Tauri */
+  --renault-color: #116efa; /* Equipo Renault */
+  --alpharomeo-color: #096905; /* Equipo Alfa Romeo */
+  --mexico-color: #dc0000; /* Equipo Racing Point / Aston Martin */
+  --hubert-color:#ff5b5b; /* Equipo Haas */
+  --hass-color: #116efa; /* Equipo Haas */
+  --orange-color:#8ebbff; /* Equipo McLaren */
+  --ferrari-point-color: #ffb2ff; /* Equipo Williams */
+  --alpha-point-color:#ff5b5b; /* Equipo Alfa Romeo */
+  --ferrari-point-color: #ffb2ff; /* Equipo Ferrari */
+  --kick-point-color: #63f850; /* Equipo Haas */
+  --kick-point-color: #63f850; /* Equipo Aston Martin */
+  --williams-point-color:  #8ebbff; /* Equipo Williams */
+  --alpine-point-color: #15009e; /* Equipo Alpine */
+}
+
+.table-container {
+  width: 60%;
+  min-width: 600px;
+  /* border: 1px solid black; */
+  margin: 100px auto;
+}
+
+.table-container th {
+  display: none;
+}
+
+.table-container tr {
+  display: flex;
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.table-container tr.table-content {
+  justify-content: space-between;
+  padding: 0;
+}
+
+.table-container tr.table-content td {
+  margin: 0 20px 0 10px;
+  font-size: 1.4rem;
+  text-align: center;
+  padding: 10px;
+}
+
+.table-container tr.table-content td .position {
+  border-right: 5px solid var(--mercedes-color);
+  padding-right: 10px;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.table-container tr.table-content td .driver-name {
+  margin-left: 10px;
+}
+
+.table-container tr.table-content td .driver-surname {
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+
+.table-container tr.table-content td .team {
+  font-size: 1rem;
+  color: #666;
+  margin-left: 10px;
+}
+
+.table-container tr.table-content td .points {
+  background-color: #ccc;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  padding: 0 10px;
+}
+
+.table-container tr.table-content td i {
+  margin-left: 20px;
+  color: #e10600;
+  font-size: 18px;
+}
+
+/* HOVER */
+
+.table-container tr:hover {
+  background-color: var(--hover-color);
+  color: #ffffff;
+}
+
+.table-container tr:hover .points {
+  color: black;
+}
+
+/* DRIVER 1 */
+
+.table-container .table-content.driver1 .position {
+    border-right: 5px solid var(--redbull-color);
+}
+
+/* DRIVER 2 */
+
+.table-container .table-content.driver2 .position {
+  border-right: 5px solid var(--ferrari-color);
+}
+
+/* DRIVER 3 */
+
+.table-container .table-content.driver3 .position {
+    border-right: 5px solid var(--mclaren-color);
+}
+
+/* DRIVER 4 */
+
+.table-container .table-content.driver4 .position {
+  border-right: 5px solid var(--ferrari-color);
+}
+
+/* DRIVER 5 */
+
+.table-container .table-content.driver5 .position {
+  border-right: 5px solid var(--redbull-color);
+}
+
+/* DRIVER 6 */
+
+.table-container .table-content.driver6 .position {
+  border-right: 5px solid var(--mclaren-color);
+}
+
+/* DRIVER 7 */
+
+.table-container .table-content.driver7 .position {
+  border-right: 5px solid var(--aston-point-color);
+}
+
+/* DRIVER 8 */
+
+.table-container .table-content.driver8 .position {
+  border-right: 5px solid var(--mercedes-color);
+}
+
+/* DRIVER 9 */
+.table-container .table-content.driver9 .position {
+  border-right: 5px solid var(--alphatauri-color);
+}
+
+/* DRIVER 10 */
+.table-container .table-content.driver10 .position {
+  border-right: 5px solid var(--renault-color);
+}
+
+/* DRIVER 11 */
+.table-container .table-content.driver11 .position {
+  border-right: 5px solid var(--alpharomeo-color);
+}
+
+/* DRIVER 12 */
+.table-container .table-content.driver12 .position {
+  border-right: 5px solid var(--mexico-color);
+}
+
+/* DRIVER 13 */
+.table-container .table-content.driver13 .position {
+  border-right: 5px solid var(--hubert-color);
+}
+
+/* DRIVER 14 */
+.table-container .table-content.driver14 .position {
+  border-right: 5px solid var(--hass-color);
+}
+
+/* DRIVER 15 */
+.table-container .table-content.driver15 .position {
+  border-right: 5px solid var(--orange-color);
+}
+
+/* DRIVER 16 */
+.table-container .table-content.driver16 .position {
+  border-right: 5px solid var(--ferrari-point-color);
+}
+
+/* DRIVER 17 */
+.table-container .table-content.driver17 .position {
+  border-right: 5px solid var(--alpha-point-color);
+}
+
+/* DRIVER 18 */
+.table-container .table-content.driver18 .position {
+  border-right: 5px solid var(--ferrari-point-color);
+}
+
+/* DRIVER 19 */
+.table-container .table-content.driver19 .position {
+  border-right: 5px solid var(--kick-point-color);
+}
+
+/* DRIVER 20 */
+.table-container .table-content.driver20 .position {
+  border-right: 5px solid var(--kick-point-color);
+}
+
+/* DRIVER 21 */
+.table-container .table-content.driver21 .position {
+  border-right: 5px solid var(--williams-point-color);
+}

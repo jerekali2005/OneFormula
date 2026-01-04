@@ -1,0 +1,236 @@
+@font-face {
+    font-family: "F1";
+    src: url("Formula1-Regular.otf");
+
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: F1;
+}
+
+body, h1, p, .container p {
+    font-family: "F1";
+    color: black;
+  }
+
+  body {
+    --background-color: hsl(180, 20%, 90%);
+    font-family: F1;
+    min-height: 100vh;
+    
+  
+    /* Añadir imagen de fondo */
+    background-image: url('fotos/fo.jpg');
+    background-size: cover; /* Ajusta la imagen para cubrir toda la pantalla */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+    background-attachment: fixed; /* Hace que el fondo se mantenga fijo al hacer scroll */
+    
+    color: hsla(0, 0%, 0%, .6);
+    text-align: center;
+  }
+h1 {
+    font-family: F1;
+  font-size: 3.2rem;
+  padding-top: 2rem;
+}
+
+h1+p {
+    font-family: F1;
+  font-size: 1.8rem;
+  padding: 2rem 0 3rem;
+}
+
+.main {
+    display: flex;
+    justify-content: space-between; /* Asegura que haya espacio entre los elementos */
+    align-items: center;
+    flex-wrap: nowrap; /* Asegura que todos los elementos se mantengan en una sola fila */
+  }
+  
+  .wrap {
+    margin: 1rem;
+    width: 23%; /* Ajusta el ancho de cada contenedor para que quepan 4 en línea */
+    transform-style: preserve-3d;
+    transform: perspective(100rem);
+    cursor: pointer;
+  }
+  .container {
+    --rX: 0;
+    --rY: 0;
+    --bX: 50%;
+    --bY: 80%;
+  
+    width: 100%; /* Ajusta para ocupar el espacio del contenedor */
+    height: 30rem; /* Ajusta la altura si es necesario */
+    border: 1px solid hsl(0, 0%, 20%); /* Líneas del recuadro más oscuras */
+    border-radius: 1.6rem;
+    overflow: hidden;
+    padding: 4rem;
+  
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    transform: rotateX(calc(var(--rX) * 1deg)) rotateY(calc(var(--rY) * 1deg));
+  
+    background-position: var(--bX) var(--bY);
+    background-size: 40rem auto;
+    box-shadow: 0 0 3rem .5rem hsla(0, 0%, 0%, .2);
+  }
+  
+  .container p {
+    font-family: F1;
+    color: hsl(0, 0%, 0%);
+    font-size: 2.2rem;
+  
+    background-color: hsl(0, 0%, 95%);
+    padding: 1rem 0;
+    border-radius: 0 0 1.6rem 1.6rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+.container::before,
+.container::after {
+  content: "";
+  font-family: F1;
+  width: 2rem;
+  height: 2rem;
+  border: 3px solid rgb(0, 0, 0);
+
+  position: absolute;
+  z-index: 2;
+
+  
+  transition: .3s;
+}
+
+.container::before {
+  top: 2rem;
+  right: 2rem;
+
+  border-bottom-width: 0;
+  border-left-width: 0;
+}
+
+.container::after {
+  bottom: 2rem;
+  left: 2rem;
+
+  border-top-width: 0;
+  border-right-width: 0;
+}
+
+.container--active {
+  transition: none;
+}
+
+
+.container {
+    position: relative; /* Permite que los elementos internos se posicionen de forma absoluta */
+    width: 30rem;
+    height: 36rem;
+    border: 1px solid hsl(0, 0%, 20%); /* Líneas del recuadro más oscuras */
+    border-radius: 1.6rem;
+    overflow: hidden; /* Asegura que los bordes redondeados se apliquen */
+  }
+  
+  .container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que la imagen cubra todo el espacio del contenedor */
+    position: absolute; /* Posiciona la imagen para que ocupe todo el contenedor */
+    top: 0;
+    left: 0;
+  }
+  
+  .container {
+    position: relative;
+    width: 30rem;
+    height: 36rem;
+    border: 1px solid hsl(0, 0%, 20%);
+    border-radius: 1.6rem;
+    overflow: hidden; /* Asegura que los bordes redondeados se respeten */
+  }
+  
+  .container p {
+    background-color:rgb(0, 0, 0);
+    padding: 1rem 0;
+    border-radius: 0 0 1.6rem 1.6rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: F1;
+    font-size: 2.2rem;
+    color: hsl(0, 0%, 99%);
+  }
+  
+  a {
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    color: inherit; /* Hereda el color del texto dentro del enlace */
+    display: block; /* Asegura que el enlace cubra todo el área de la tarjeta */
+  }
+  
+
+.wrap:hover .container::before,
+.wrap:hover .container::after {
+  width: calc(100% - 4rem);
+  height: calc(100% - 4rem);
+}
+
+.abs-site-link {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  color: hsla(0, 0%, 0%, 1);
+  font-size: 1.6rem;
+}
+
+.container img {
+    width: 100%;
+    height: auto;
+    border-radius: 1.6rem;
+  }
+  
+
+  /* Calendario - Primera tarjeta */
+.container--1 {
+    background: linear-gradient(hsla(0, 0%, 100%, .1), hsla(0, 0%, 100%, .1)), url("fotos/cal.jpg");
+    background-position: center;
+    background-size: cover;
+  }
+  
+ /* Clasificación - Segunda tarjeta */
+.container--2 {
+    background: linear-gradient(hsla(0, 0%, 100%, .1), hsla(0, 0%, 100%, .1)), url("fotos/pil.jpg");
+    background-position: center;
+    background-size: cover;
+  }
+  
+  /* Análisis Carrera - Tercera tarjeta */
+  .container--3 {
+    background: linear-gradient(hsla(0, 0%, 100%, .1), hsla(0, 0%, 100%, .1)), url("fotos/an.jpg");
+    background-position: center;
+    background-size: cover;
+  }
+
+  /* En Vivo - Cuarta tarjeta */
+.container--4 {
+    background: linear-gradient(hsla(0, 0%, 100%, .1), hsla(0, 0%, 100%, .1)), url("fotos/f1.jpg");
+    background-position: center;
+    background-size: cover;
+}

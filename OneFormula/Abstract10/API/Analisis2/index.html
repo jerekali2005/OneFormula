@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de F1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Análisis Post-Carrera de F1</h1>
+</header>
+
+<div class="tab">
+    <button class="tablinks" onclick="openTab(event, 'race-details')">Detalles de la Carrera</button>
+    <button class="tablinks" onclick="openTab(event, 'final-results')">Resultados Finales</button>
+    <button class="tablinks" onclick="openTab(event, 'qualifying')">Resultados Clasificación</button>
+    <button class="tablinks" onclick="openTab(event, 'pit-stops')">Paradas en Pits</button>
+    <button class="tablinks" onclick="openTab(event, 'position-progress')">Gráfico de Posiciones</button>
+    <button class="tablinks" onclick="openTab(event, 'team-radio')">Team Radio</button>
+</div>
+
+<div id="race-details" class="tabcontent">
+    <h2>Detalles de la Carrera</h2>
+    <div id="race-info"></div>
+</div>
+
+<div id="final-results" class="tabcontent">
+    <h2>Resultados Finales</h2>
+    <div id="race-results"></div>
+</div>
+
+<div id="qualifying" class="tabcontent">
+    <h2>Resultados Clasificación</h2>
+    <div id="qualifying-results"></div>
+</div>
+
+<div id="pit-stops" class="tabcontent">
+    <h2>Paradas en Pits</h2>
+    <div id="pit-stop-details"></div>
+</div>
+
+<div id="position-progress" class="tabcontent">
+    <h2>Gráfico de Posiciones</h2>
+    <canvas id="position-chart"></canvas>
+</div>
+
+<div id="team-radio" class="tabcontent">
+    <h2>Team Radio</h2>
+    <div id="radio-messages"></div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

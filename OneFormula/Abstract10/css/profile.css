@@ -1,0 +1,223 @@
+@font-face {
+  font-family: Formula;
+  src: url('../Formula1-Regular-1.ttf')
+}
+
+body {
+  background-image: url(contact_back);
+}
+
+span{
+color:white;
+
+}
+
+.profile-container {
+  display: flex;
+  justify-content: flex-start;
+  padding: 20px;
+}
+
+
+
+
+
+.coin-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 24px; /* Tamaño del texto más grande */
+  font-weight: bold; /* Texto en negrita */
+}
+
+.coin-list li {
+  display: flex;
+  align-items: center; /* Asegura la alineación vertical al centro */
+  margin-bottom: 15px;
+}
+
+.coin-icon {
+  width: 40px;  /* Tamaño del icono */
+  height: 40px;
+  margin-right: 10px; /* Espacio entre el icono y el número */
+  display: inline-block; /* Asegura que el ícono esté alineado horizontalmente */
+  vertical-align: middle; /* Alineación vertical */
+}
+
+.OneCoins {
+  font-size: 24px; /* Tamaño del número de monedas */
+  font-weight: bold;
+  color: rgb(254, 254, 255); /* Cambiar color del número según preferencia */
+}
+
+span {
+  font-size: 28px; /* Aumentamos el tamaño del nombre de usuario */
+  color: white;
+  font-weight: bold; /* Negrita para destacar más */
+}
+
+
+
+
+
+
+
+.inventory-grid {
+  width: 55%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  padding: 10px;
+  background-color: rgb(75, 75, 75);
+  border: 3px solid blue; /* Marco azul */
+  border-radius: 10px;    /* Bordes redondeados opcional */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+}
+
+.inventory-item {
+  width: 150px;
+  height: 173px;
+  margin: 10px;
+  cursor: pointer;
+  text-align: center;
+  align-items: center;
+  text-align: center;
+  display: inline-block; /* Para que cada elemento se adapte a su contenido */
+  padding: 10px;
+ 
+  background: radial-gradient(circle, rgb(61, 61, 61), rgba(0, 0, 0, 0.3));
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease; /* Efecto al hacer hover */
+  position: relative; /* Necesario para el pseudo-elemento */
+  border-radius:4px;
+}
+
+.inventory-item:hover {
+  transform: scale(1.2); /* Efecto de zoom suave en hover */
+}
+
+/* Efecto de destello */
+.inventory-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(247, 0, 0,1), rgba(245, 0, 0, 0.3));
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 0;
+  border-radius:4px;
+}
+
+.inventory-item:hover::before {
+  opacity: 1;
+}
+
+.inventory-item img {
+  max-width: 87%; /* Adaptar al tamaño natural de la imagen */
+  height: auto; /* Mantener la proporción de la imagen */
+  transition: transform 0.5s ease-in-out;
+  overflow: hidden;
+  border-radius: 15%; /* Hacer las imágenes circulares, si es deseado */
+  position: relative; /* Asegura que las imágenes estén encima del destello */
+  z-index: 1;
+}
+
+.inventory-item img[title] {
+  position: relative;
+}
+
+.inventory-item img[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  top: 110%; /* Ajuste para mostrar debajo de la imagen */
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  background-color: rgba(5, 85, 131, 0.8);
+  color: #fff;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 14px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.inventory-item img[title]:hover::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 5px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.8) transparent transparent transparent;
+}
+
+
+
+
+
+
+
+
+
+
+/* Estilos adicionales para botones y otros elementos */
+.boton-container {
+  font-family: Formula;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.boton-imagen {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 16px;
+  border-radius: 5px;
+  width: 350px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.boton-imagen img {
+  max-width: 60px;
+  max-height: 60px;
+  margin-right: 10px;
+}
+
+.boton-imagen:hover {
+  background-color: rgba(247, 51, 51, 0.9);
+  color: white;
+}
+
+.Nav {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  font-family: Formula;
+  padding: 10px 20px;
+}
+
+canvas {
+  -webkit-filter: blur(0.6px);
+  -moz-filter: blur(0.6px);
+  filter: blur(0.6px);
+}
+
+
+
+
+
+/* Estilo para el inventario (derecha) con marco azul */
+

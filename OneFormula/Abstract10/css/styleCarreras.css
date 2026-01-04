@@ -1,0 +1,148 @@
+@font-face {
+  font-family: Formula;
+  src: url('../Formula1-Regular-1.ttf')
+}
+
+body
+{
+ background-color: rgb(34, 33, 31); 
+}
+.contenedor {
+  font-family: Formula;
+  text-align: center;
+  margin-top: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+  z-index: 1; /* Asegura que esté debajo del .back */
+}
+
+.boton-container {
+  display: flex;
+  flex-wrap: wrap; /* Permite que los contenedores de botones se envuelvan a la siguiente línea */
+  justify-content: center; /* Centra los contenedores de botones horizontalmente */
+}
+
+
+.boton-imagen {
+  font-family: Formula;
+  display: inline-block;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 16px;
+  border-radius: 5px;
+  width: 350px; /* Establece un ancho fijo para los botones */
+  text-align: left;
+  white-space: nowrap; /* Evita que el texto se rompa */
+  overflow: hidden; /* Oculta el texto que no cabe */
+  text-overflow: ellipsis; /* Muestra puntos suspensivos para indicar que hay más texto oculto */
+}
+
+.boton-imagen img {
+  vertical-align: middle;
+  margin-right: 10px;
+  max-width: 60px; /* Establece el ancho máximo de la imagen */
+  max-height: 60px; /* Establece la altura máxima de la imagen */
+}
+
+.boton-imagen span {
+  overflow: hidden; /* Oculta el texto que no cabe */
+  white-space: nowrap; /* Evita que el texto se rompa */
+  text-overflow: ellipsis; /* Muestra puntos suspensivos para indicar que hay más texto oculto */
+}
+
+.boton-par img {
+  vertical-align: middle;
+  margin-right: 10px;
+  max-width: 60px; /* Establece el ancho máximo de la imagen */
+  max-height: 60px; /* Establece la altura máxima de la imagen */
+}
+
+.boton-par span {
+  overflow: hidden; /* Oculta el texto que no cabe */
+  white-space: nowrap; /* Evita que el texto se rompa */
+  text-overflow: ellipsis; /* Muestra puntos suspensivos para indicar que hay más texto oculto */
+}
+
+
+.boton-par {
+  display: flex;
+}
+
+.boton-par button {
+  display: flex; /* Usa el modelo de caja flexible */
+  align-items: start; /* Alinea los elementos verticalmente */
+}
+
+.boton-par button .boton-imagen {
+  flex: 1; /* Hace que el botón ocupe todo el espacio disponible */
+}
+
+.boton-par button .boton-imagen img {
+  max-width: 60px; /* Establece el ancho máximo de la imagen */
+  max-height: 60px; /* Establece la altura máxima de la imagen */
+  margin-right: 10px; /* Añade un margen derecho para separar la imagen del texto */
+}
+
+
+
+
+
+.boton-imagen {
+  position: relative;
+}
+
+.boton-imagen span {
+  display: block;
+}
+
+.boton-imagen .descripcion {
+  position: absolute;
+  vertical-align: middle;
+  font-size: x-small;
+  top: 40%; /* Coloca la descripción justo debajo del texto */
+  left: 26%; /* Alinea la descripción a la izquierda */
+}
+
+
+.boton-imagen:hover {
+  background-color: rgba(0, 0, 0, 0.9); /* Cambia el color de fondo con opacidad */
+}
+
+
+.boton-imagen {
+  transition: background-color 0.3s ease; /* Agrega una transición para el cambio de color de fondo */
+}
+
+.boton-imagen:hover {
+  background-color: rgba(247, 51, 51, 0.9); /* Cambia el color de fondo con opacidad */
+  color: white;
+}
+
+.boton-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 800px; /* Ajusta el ancho máximo según tu preferencia */
+  margin: 0 auto;
+}
+
+.boton-par {
+  display: flex;
+  flex-wrap: wrap; /* Para que los botones se envuelvan si no caben en una sola fila */
+  justify-content: center; /* Centra los botones horizontalmente */
+  
+}
+
+.Nav {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  font-family: Formula;
+  padding: 10px 20px; /* Espacio interior alrededor del texto del enlace */
+}
+
+

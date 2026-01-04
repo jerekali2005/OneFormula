@@ -1,0 +1,20 @@
+/* color-picker.css */
+
+/* Estilo para el selector de color en la barra de navegación */
+#color-picker select {
+    padding: 5px;
+    color: black;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 4px;
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-size: 16px; /* Tamaño de fuente ajustado para mejor visualización */
+    margin-left: 20px; /* Espaciado para separar del resto de elementos */
+}
+
+/* Opcional: Estilo adicional para mejorar la apariencia en dispositivos móviles */
+@media (max-width: 768px) {
+    #color-picker select {
+        font-size: 14px; /* Tamaño de fuente más pequeño en pantallas pequeñas */
+    }
+}

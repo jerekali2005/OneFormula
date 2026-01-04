@@ -1,0 +1,46 @@
+@font-face {
+    font-family: 'F1';
+    src: url('../X/Mundial_Pilotos/Formula1-Regular.otf') format('truetype');
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.tab {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.tab button {
+    background-color: #333;
+    color: white;
+    padding: 14px 20px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    margin: 0 5px;
+}
+
+.tab button:hover {
+    background-color: #555;
+}
+
+.tabcontent {
+    display: none;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.tabcontent.active {
+    display: block;
+}

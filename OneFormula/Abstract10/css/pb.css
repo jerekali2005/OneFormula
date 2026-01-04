@@ -1,0 +1,138 @@
+@font-face {
+  font-family: Formula;
+  src: url('../Formula1-Regular-1.ttf')
+}
+body {
+  font-family: Formula;
+  margin: 0;
+  padding: 0;
+}
+
+.battle-pass {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch; /* Ajusta la altura de todas las cajas */
+  margin-top: 50px;
+}
+
+.tier {
+  border: 2px solid rgb(255, 0, 0);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  width: 200px;
+  height: 500px;
+  background-color: #ffffff;
+}
+
+.tier h2 {
+  margin-top: 0;
+}
+
+.tier p {
+  margin-bottom: 0;
+}
+
+.tier img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Estilos para el botón */
+.purchase button {
+  background-color: #ccc; /* Color de fondo gris */
+  color: rgb(0, 0, 0); /* Color de texto blanco */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Transición suave */
+  display: inline-block;
+}
+
+/* Cambiar color cuando se pasa el mouse por encima */
+.purchase button:hover {
+  background-color: #4caf50; 
+  color: rgb(255, 255, 255);/* Color de fondo verde */
+}
+
+/* Estilos para la imagen dentro del botón */
+.purchase button img {
+  max-width: 100%; /* Ajustar la imagen al tamaño del botón */
+  height: auto;
+  vertical-align: middle;
+}
+
+
+.purchase
+{
+  margin-left: 13.3cm;
+}
+
+
+/* Estilos para la animación */
+@keyframes purchaseAnimation {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+#purchase-animation {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  background-color: rgba(0, 255, 0, 0.5); /* Color verde semi-transparente */
+  border-radius: 50%;
+  animation: purchaseAnimation 1s ease-out forwards; /* Aplicar la animación */
+  display: none; /* Ocultar por defecto */
+}
+
+
+/* Estilos para la animación de los fuegos artificiales */
+@keyframes fireworks {
+  0% {
+    transform: scale(1) translateY(0) rotate(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(5) translateY(-200px) rotate(720deg); /* Fuegos artificiales más grandes */
+    opacity: 0;
+  }
+}
+
+.firework {
+  position: fixed;
+  width: 20px; /* Tamaño de los fuegos artificiales */
+  height: 20px; /* Tamaño de los fuegos artificiales */
+  background-color: #f00; /* Color rojo */
+  border-radius: 50%;
+  animation: fireworks 5s ease-out forwards; /* Duración de la animación más larga */
+}
+
+/* Estilos del confeti */
+.confeti-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.confeti {
+  position: absolute;
+  width: 20px; /* Ancho de la imagen de la rueda de F1 */
+  height: auto; /* Altura se ajusta automáticamente */
+  animation: confeti-fall 10s linear infinite;
+}
+
+@keyframes confeti-fall {
+  0% {
+    transform: translateY(-10px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+  }
+}

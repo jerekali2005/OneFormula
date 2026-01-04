@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Analisis carrera</h1>
+
+        <!-- Selección de temporada y ronda (siempre visible) -->
+        <div id="selection-form">
+            <label for="season">Temporada:</label>
+            <select id="season"></select>
+
+            <label for="round">Carrera:</label>
+            <select id="round"></select>
+
+            <button id="fetch-results">ver datos</button>
+        </div>
+
+        <!-- Pestañas -->
+        <div class="tabs">
+            <button class="tab-button" onclick="openTab('race-results')">Resultado - Carrera</button>
+            <button class="tab-button" onclick="openTab('pit-stops')">Paradas en Boxes</button>
+            <button class="tab-button" onclick="openTab('lap-times')">Tiempos de vuelta</button>
+            <button class="tab-button" onclick="openTab('qualifying-results')">Resultados - Clasificación</button>
+            <button class="tab-button" onclick="openTab('sprint-results')">Resultados - sprint</button>
+        </div>
+
+        <!-- Sección de Resultados de Carrera -->
+        <div id="race-results" class="tab-content">
+            <h2>Resultado - Carrera</h2>
+            <ul id="race-list"></ul>
+        </div>
+
+        <!-- Sección de Paradas en Pits -->
+        <div id="pit-stops" class="tab-content">
+            <h2>Paradas en Boxes</h2>
+            <ul id="pit-stops-list"></ul>
+        </div>
+
+        <!-- Sección de Tiempos de Vuelta -->
+        <div id="lap-times" class="tab-content">
+            <h2>Tiempos de vuelta</h2>
+            <label for="lap-select">Elegir vuelta:</label>
+            <select id="lap-select"></select>
+            <ul id="lap-times-list"></ul>
+        </div>
+
+        <!-- Sección de Resultados de Clasificación -->
+        <div id="qualifying-results" class="tab-content">
+            <h2>Resultados - Clasificación</h2>
+            <ul id="qualifying-list"></ul>
+        </div>
+
+        <!-- Sección de Resultados de Sprint -->
+<div id="sprint-results" class="tab-content">
+    <h2>Resultados - sprint</h2>
+    <ul id="sprint-list"></ul>
+</div>  
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

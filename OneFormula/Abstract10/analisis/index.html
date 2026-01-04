@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Data Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>F1 Race Data</h1>
+        
+        <!-- Selección de año -->
+        <label for="yearSelect">Selecciona el año:</label>
+        <select id="yearSelect" onchange="loadRaces()">
+            <option value="">Selecciona un año</option>
+        </select>
+
+        <!-- Selección de carrera -->
+        <label for="raceSelect">Selecciona la carrera:</label>
+        <select id="raceSelect" onchange="loadRaceData()">
+            <option value="">Selecciona una carrera</option>
+        </select>
+
+        <!-- Pestañas para mostrar datos -->
+        <div class="tab">
+            <button class="tablinks" onclick="openTab(event, 'FinalResults')">Resultados Finales</button>
+            <button class="tablinks" onclick="openTab(event, 'PitStops')">Paradas en Boxes</button>
+            <button class="tablinks" onclick="openTab(event, 'QualifyingResults')">Resultados de Qualy</button>
+            <button class="tablinks" onclick="openTab(event, 'SprintResults')">Resultados del Sprint</button>
+        </div>
+
+        <!-- Contenido de las pestañas -->
+        <div id="FinalResults" class="tabcontent">
+            <h2>Resultados de la carrera</h2>
+            <div id="finalResults" class="results-container"></div>
+        </div>
+
+        <div id="PitStops" class="tabcontent">
+            <h2>Paradas en Boxes</h2>
+            <div id="pitStops" class="results-container"></div>
+        </div>
+
+        <div id="QualifyingResults" class="tabcontent">
+            <h2>Resultados de Qualy</h2>
+            <div id="qualifyingResults" class="results-container"></div>
+        </div>
+
+        <div id="SprintResults" class="tabcontent">
+            <h2>Resultados del Sprint</h2>
+            <div id="sprintResults" class="results-container"></div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

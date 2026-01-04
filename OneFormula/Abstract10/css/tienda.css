@@ -1,0 +1,396 @@
+@font-face {
+    font-family: Formula;
+    src: url('../Formula1-Regular-1.ttf')
+  }
+
+
+
+
+
+.tienda
+{
+  margin-top: 1cm;
+  display: flex;
+  justify-content: center;
+ 
+
+  }
+
+.obj
+{
+    align-items: center;
+    font-family: Formula;
+    background-color: rgb(255, 255, 255);
+    border-color: red;
+    border-radius: 0.5cm;
+    width: 4.4cm;
+    height: auto;
+    text-align: center;
+    cursor: crosshair;
+    margin: 0 10px;
+    text-align: center;
+    
+}
+
+.obj:hover {
+    background-color: #ff8e8e; 
+  }
+
+.btn
+{
+    font-size: x-small;
+    font-family: Formula;
+    text-align: center;
+    align-items: center;
+    border-radius: 2cm;
+    background-color: #00ff73; 
+}
+
+.btn:hover
+{
+    color: white;
+    background-color: red;
+}
+
+
+.purchase-button {
+  position: absolute; /* Posicionarlo absolutamente */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0; /* Ocupa todo el espacio del div */
+  background: rgba(255, 255, 255, 0); /* Fondo transparente */
+  border: none; /* Sin borde */
+  cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+}
+
+
+.top-bar {
+  display: flex;
+  padding: 30px;
+  align-items: center;
+}
+
+.bar-actions {
+  display: flex;
+}
+
+.bar-actions a {
+  background-color: #0D47A1;
+  border: 3px solid #1565C0;
+  padding: 5px 15px;
+  text-decoration: none;
+  color: #90CAF9;
+  font-size: 22px;
+  font-weight: 500;
+  
+  transition: background-color .3s;
+}
+
+.bar-actions a:last-child {
+  margin-right: 0;
+}
+
+.menu {
+  margin: 0 auto;
+  display: flex;
+}
+
+.menu a {
+  background-color: #0c48a0;
+  color: #90CAF9;
+  text-decoration: none;
+  padding: 5px 15px;
+  font-weight: 500;
+  font-size: 18px;
+  text-transform: uppercase;
+  transition: background-color .3s;
+}
+
+.menu a:hover, .bar-actions a:hover {
+  background-color: #1976D2;
+}
+
+.menu a.active {
+  background-color: white;
+  color: #0D47A1;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.store {
+  padding: 0 15px;
+  flex: 1;
+  display: flex;
+}
+
+.store-big {
+  display: flex;
+  flex-direction: column;
+  flex: 3;
+  width: 240px;
+}
+
+.store-section-info {
+  position: relative;
+  margin-bottom: 10px;
+  font-family:Formula;
+}
+
+.store-section-info h1 {
+  color: rgb(167, 165, 165);
+  font-size: 25px;
+  font-family:Formula;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+  
+}
+
+
+
+.store-items {
+  display: flex;
+  flex: 1;
+}
+
+.store-item {
+  display: flex;
+  flex: 1;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 20px;
+  flex-direction: column;
+  border: 3px solid black;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 0 0 0px #d60303;
+  transition: box-shadow .3s;
+  
+}
+
+
+
+
+.store-item:hover {
+  box-shadow: 0 0 0 5px #ffffff;
+}
+
+.store-item:last-child {
+  margin-right: 0;
+}
+
+.store-item-shadow {
+  width: 100%;
+  height: 100%;
+  box-shadow: inset 0 0 150px -25px black;
+  position: absolute;
+}
+
+.rare {
+  background-color: #0075d2;
+  border-color: #61afff;
+}
+
+.epic {
+  background-color: #784fc1;
+  border-color: #ba9dec;
+
+}
+
+.special {
+  background-color: #4fb0c1;
+  border-color: #54d0e6;
+
+}
+
+.hex {
+  height:500px;
+  background-color: #395d8d;
+  border-color: #4c7aaf;
+}
+
+
+
+.common {
+  background-color: #388E3C;
+  border-color: #4CAF50;
+}
+
+
+.grey {
+  background-color: #818181;
+  border-color: #a7a7a7;
+}
+
+
+
+.legendary{
+  
+  background-color: #ee9209;
+  border-color: #d1831d;
+}
+
+.mythic{
+  height:500px;
+  background-color: #ee0909;
+  border-color: #be1a1a;
+}
+
+.store-item-details1 {
+  padding: 0;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  position: relative; /* Asegura que se posicione correctamente */
+  z-index: 1; /* Asegura que esté en frente */
+  margin-top: auto; /* Empuja los detalles hacia abajo */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); /* Define la forma inclinada */
+  border-top: 5px solid #ff0000; /* Cambia el color aquí según necesites */
+}
+
+.store-item-details2 {
+  padding: 0;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  position: relative; /* Asegura que se posicione correctamente */
+  z-index: 1; /* Asegura que esté en frente */
+  margin-top: auto; /* Empuja los detalles hacia abajo */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); /* Define la forma inclinada */
+  border-top: 5px solid #cc00ff; /* Cambia el color aquí según necesites */
+}
+
+.store-item-details3 {
+  padding: 0;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.1px;
+  position: relative; /* Asegura que se posicione correctamente */
+  z-index: 1; /* Asegura que esté en frente */
+  margin-top: auto; /* Empuja los detalles hacia abajo */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); /* Define la forma inclinada */
+  border-top: 5px solid #3cff0c; /* Cambia el color aquí según necesites */
+}
+
+
+.store-item-details4 {
+  padding: 0;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  position: relative; /* Asegura que se posicione correctamente */
+  z-index: 1; /* Asegura que esté en frente */
+  margin-top: auto; /* Empuja los detalles hacia abajo */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); /* Define la forma inclinada */
+  border-top: 5px solid #38a5ff; /* Cambia el color aquí según necesites */
+}
+
+
+
+
+
+
+.store-item-details1 h1 {
+  color: #fff9f9;
+  font-size: 25px;
+  position:center;
+}
+
+.store-item-details2 h1 {
+  color: #fff9f9;
+  font-size: 25px;
+  position:center;
+}
+
+
+
+
+.store-item-details p {
+  font-family: 'Roboto', sans-serif;
+  color: #ffffff;
+}
+
+
+
+
+
+.store-item-price {
+  text-align: center;
+  padding: 10px;
+  font-size: 25px;
+  color: white;
+  background-color: #09224a;
+  position: relative; /* Mantiene su posición */
+  z-index: 1; /* Asegura que esté en frente */
+}
+
+
+
+
+
+.store-small {
+  margin-left: 25px;
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.store-items-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.store-items-group .store-items {
+  margin-bottom: 20px;
+}
+
+.store-items-group .store-items:last-child {
+  margin-bottom: 0;
+}
+
+.info-section {
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  margin: 50px 0;
+  color: #c0e3ff;
+  font-size: 18px;
+}
+
+.bottom-bar {
+  background-color: #08224a;
+  padding: 15px 30px;
+  display: flex;
+}
+
+.bottom-bar a {
+  margin-left: auto;
+  border: 1px solid;
+  color: #acc1de;
+  font-family: 'Roboto', sans-serif;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 18px;
+  background-color: transparent;
+  transition: background-color .3s;
+}
+
+.bottom-bar a:hover {
+  background-color: #193f75;
+}

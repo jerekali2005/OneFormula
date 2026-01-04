@@ -1,0 +1,158 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Tab styles */
+.tab {
+    overflow: hidden;
+    border: 1px solid #ccc;
+    background-color: #f1f1f1;
+}
+
+.tab button {
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.tab button:hover {
+    background-color: #ddd;
+}
+
+.tab button.active {
+    background-color: #ccc;
+}
+
+.tabcontent {
+    display: none;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+/* Styles for the race result table */
+.race-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+.race-table thead tr {
+    background-color: #f2f2f2;
+}
+
+.race-table th, .race-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+.race-table tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.race-table tbody tr:nth-of-type(even) {
+    background-color: #f9f9f9;
+}
+
+/* Se eliminó el hover */
+
+/* Highlight for podium and DNF rows */
+.race-table .gold {
+    background-color: #FFD700;
+}
+
+.race-table .silver {
+    background-color: #C0C0C0;
+}
+
+.race-table .bronze {
+    background-color: #CD7F32;
+}
+
+.race-table .dnf {
+    background-color: #FF6347;
+    color: white;
+}
+
+/* Styling for Qualy rows */
+.qualy-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.result-card {
+    flex: 1 1 48%;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.result-card.fastest {
+    background-color: #9400D3;
+    color: white;
+}
+
+/* General card for sprint and pit stops */
+.result-card {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Adaptation for mobile devices */
+@media (max-width: 768px) {
+    .result-card {
+        flex: 1 1 100%; /* Para que ocupe todo el ancho en pantallas pequeñas */
+    }
+    
+    .race-table th, .race-table td {
+        font-size: 14px; /* Reduce the font size slightly for smaller screens */
+    }
+}
